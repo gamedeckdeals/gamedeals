@@ -29,7 +29,9 @@ TAGLINE = "Today's best PC game discounts across Steam, GOG, Humble and more."
 
 # Set once the site is live (used for canonical tags + sitemap). Safe to leave
 # as-is until then; the site still works.
-SITE_URL = os.environ.get("SITE_URL", "https://gamedeckdeals.github.io/gamedeals").rstrip("/")
+# Use `or` (not a get default) so an empty env var from CI falls back to this,
+# rather than overriding it with "".
+SITE_URL = (os.environ.get("SITE_URL") or "https://gamedeckdeals.github.io/gamedeals").rstrip("/")
 
 # Paste your Google AdSense client id (e.g. "ca-pub-1234567890123456") once
 # approved. Blank = no ads rendered.
