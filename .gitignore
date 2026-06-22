@@ -1,0 +1,5 @@
+# Generated site output — rebuilt on every run, no need to commit it.
+public/
+__pycache__/
+*.pyc
+.DS_Store
