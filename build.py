@@ -84,6 +84,80 @@ PAGES = [
                  "now, sorted by Metacritic score.",
         "params": {"sortBy": "Metacritic", "pageSize": 60, "onSale": 1},
     },
+    {
+        "slug": "free-games",
+        "h1": "Free PC Games Right Now",
+        "title": "Free PC Games Right Now — Claim Them Before They're Gone",
+        "desc": "PC games you can grab for $0 right now. Free giveaways come and go "
+                "fast — updated daily so you never miss one.",
+        "intro": "Games going for $0 right now. Free giveaways disappear fast, so "
+                 "claim anything here while it lasts.",
+        "params": {"upperPrice": 0, "sortBy": "Deal Rating", "pageSize": 60, "onSale": 1},
+    },
+    {
+        "slug": "cheap-games-under-10",
+        "h1": "Best PC Games Under $10",
+        "title": "Best PC Games Under $10 on Sale Today",
+        "desc": "Great PC games on sale for under ten dollars right now, ranked by "
+                "deal quality. Updated daily.",
+        "intro": "Every game here is discounted to under $10 right now, ranked so "
+                 "the best deals rise to the top.",
+        "params": {"upperPrice": 10, "sortBy": "Deal Rating", "pageSize": 60, "onSale": 1},
+    },
+    {
+        "slug": "cheap-games-under-20",
+        "h1": "Best PC Games Under $20",
+        "title": "Best PC Games Under $20 on Sale Today",
+        "desc": "Quality PC games on sale for under twenty dollars right now. "
+                "Updated daily.",
+        "intro": "On-sale games under $20 right now, including bigger titles that "
+                 "have dropped into range.",
+        "params": {"upperPrice": 20, "sortBy": "Deal Rating", "pageSize": 60, "onSale": 1},
+    },
+    {
+        "slug": "steam-deals",
+        "h1": "Best Steam Deals Today",
+        "title": "Best Steam Deals Today — Top Discounts on Steam",
+        "desc": "The best PC game discounts on Steam right now, ranked by deal "
+                "quality. Updated daily.",
+        "intro": "The top active discounts on Steam right now.",
+        "params": {"storeID": 1, "sortBy": "Deal Rating", "pageSize": 60, "onSale": 1},
+    },
+    {
+        "slug": "epic-deals",
+        "h1": "Best Epic Games Store Deals Today",
+        "title": "Best Epic Games Store Deals Today",
+        "desc": "Current PC game discounts on the Epic Games Store, ranked by deal "
+                "quality. Updated daily.",
+        "intro": "The best active discounts on the Epic Games Store right now.",
+        "params": {"storeID": 25, "sortBy": "Deal Rating", "pageSize": 60, "onSale": 1},
+    },
+    {
+        "slug": "gog-deals",
+        "h1": "Best GOG Deals Today",
+        "title": "Best GOG Deals Today — DRM-Free PC Game Discounts",
+        "desc": "Top DRM-free PC game discounts on GOG.com right now. Updated daily.",
+        "intro": "The best active discounts on GOG.com — all DRM-free.",
+        "params": {"storeID": 7, "sortBy": "Deal Rating", "pageSize": 60, "onSale": 1},
+    },
+    {
+        "slug": "humble-deals",
+        "h1": "Best Humble Store Deals Today",
+        "title": "Best Humble Store Deals Today",
+        "desc": "Current PC game discounts at the Humble Store, ranked by deal "
+                "quality. Updated daily.",
+        "intro": "The best active discounts at the Humble Store right now.",
+        "params": {"storeID": 11, "sortBy": "Deal Rating", "pageSize": 60, "onSale": 1},
+    },
+    {
+        "slug": "fanatical-deals",
+        "h1": "Best Fanatical Deals Today",
+        "title": "Best Fanatical Deals Today — PC Game Discounts",
+        "desc": "Top PC game discounts on Fanatical right now, ranked by deal "
+                "quality. Updated daily.",
+        "intro": "The best active discounts on Fanatical right now.",
+        "params": {"storeID": 15, "sortBy": "Deal Rating", "pageSize": 60, "onSale": 1},
+    },
 ]
 
 
