@@ -35,6 +35,10 @@ SITE_URL = os.environ.get("SITE_URL", "https://gamedeckdeals.github.io/gamedeals
 # approved. Blank = no ads rendered.
 ADSENSE_CLIENT = os.environ.get("ADSENSE_CLIENT", "").strip()
 
+# Google Search Console verification token. This is public by design (it shows
+# as a <meta> tag on every page) — safe to commit.
+GOOGLE_VERIFY = os.environ.get("GOOGLE_VERIFY", "CwiffUvAYvslENAsU9uiuXY_EODdNggmb_wq9Ai6bpQ").strip()
+
 USER_AGENT = "DailyGameDeals/1.0 (static site generator; +https://www.cheapshark.com)"
 
 # Each page is a different useful view of the same live data.
@@ -249,6 +253,8 @@ def render_page(page, deals, stores, now):
         for p in PAGES
     )
     canonical = f'{SITE_URL}/{"" if page["slug"]=="index" else page["slug"]+".html"}'
+    verify_meta = (f'<meta name="google-site-verification" content="{html.escape(GOOGLE_VERIFY)}">'
+                   if GOOGLE_VERIFY else "")
     cards = "".join(deal_card(d, stores) for d in deals) if deals else \
         '<div class="empty">No deals loaded this run — check back after the next update.</div>'
 
@@ -257,6 +263,7 @@ def render_page(page, deals, stores, now):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+{verify_meta}
 <title>{html.escape(page["title"])}</title>
 <meta name="description" content="{html.escape(page["desc"])}">
 <link rel="canonical" href="{html.escape(canonical)}">
